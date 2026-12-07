@@ -31,7 +31,7 @@ FIELDS = {  # column -> transcription rule given to the model
     "Scientific Name": "Genus and species, plus rank and infraspecific name if present (e.g. 'Proserpinaca palustris var. amblyogona'), with no authors.",
     "Author": "ALL authorship exactly as printed, never shortened or dropped: everything that follows the species epithet. 'Tillandsia usneoides (L.) L.' -> '(L.) L.'; 'Proserpinaca palustris L. var. amblyogona Fern.' -> 'L. var. amblyogona Fern.'",
     "Identification Qualifier": "Only if the label uses cf., aff., or '?'.",
-    "Family": "Plant family as printed.",
+    "Family": "Plant family as printed, e.g. 'Acanthaceae'.",
     "Identified By": "Determiner's name, using the fullest version on the sheet (a determiner's stamp or annotation slip often has the full name), written in normal capitalization: 'LARRY E. BROWN' -> 'Larry E. Brown'.",
     "Date Identified": "Determination date as YYYY-MM-DD. If there is a handwritten date next to the determiner's name stamp or on a determination slip (e.g. 'LARRY E. BROWN 13/10/2005' or '21/09/' beside a printed 2005), ALWAYS use it: it is written day/month/year, so 13/10/2005 -> 2005-10-13. Do not flag this as uncertain when the date is legible. Only if no such date exists, use the year from 'Determined by' (e.g. '2005').",
     "Taxon Remarks": "Common name and status line as printed, e.g. 'Spanish Moss, Native Herb'.",
